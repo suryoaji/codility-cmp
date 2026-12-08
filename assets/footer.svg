@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="120" viewBox="0 0 1200 120" role="img" aria-label="Happy practicing. Made by Suryo Aji, suryoaji.github.io">
+  <defs>
+    <linearGradient id="fbg" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#1c1b19"/>
+      <stop offset="1" stop-color="#2a1f17"/>
+    </linearGradient>
+    <linearGradient id="faccent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#FB923C"/>
+      <stop offset="1" stop-color="#F472B6"/>
+    </linearGradient>
+    <style>
+      .sans { font-family: -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif; }
+      .mono { font-family: 'SFMono-Regular', Menlo, Consolas, monospace; }
+    </style>
+  </defs>
+  <rect width="1200" height="120" rx="18" fill="url(#fbg)"/>
+  <rect x="540" y="100" width="120" height="4" rx="2" fill="url(#faccent)"/>
+  <text x="600" y="58" text-anchor="middle" class="sans" font-size="26" font-weight="800" fill="#ffffff">Happy practicing. Ship green tests.</text>
+  <text x="600" y="90" text-anchor="middle" class="mono" font-size="15" fill="#FB923C">suryoaji.github.io</text>
+</svg>
